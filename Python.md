@@ -11,3 +11,12 @@ https://github.com/Ludwinic1/Data-Pipeline
 Stop Using Pip - This New Tool is 100x Faster (UV Tutorial) 
 
 https://www.youtube.com/watch?v=6pttmsBSi8M
+
+## python imports
+
+import time
+import pandas as pd
+import polars as pl
+import numpy as np
+
+df = pd.read_csv("textfile.csv")
