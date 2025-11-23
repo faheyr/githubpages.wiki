@@ -20,3 +20,10 @@ import polars as pl
 import numpy as np
 
 df = pd.read_csv("textfile.csv")
+
+polars is best for large tables, qicker and more efficient. 
+
+
+## Data wrangler
+
+https://www.youtube.com/watch?v=tSY7wXv5W-Q&t=2s
