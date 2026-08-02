@@ -2,6 +2,10 @@
 
 https://sap-samples.github.io/hana-developer-cli-tool-example/
 
+HANA CON
+
+https://github.com/sapmentors/hanatech.community/tree/2026-slides
+
 
 Keynote:
 
