@@ -20,7 +20,7 @@
 
 iceDQ - give slide
 
-##Requirements
+## Requirements
 
 - Why are we using BW, p-HANA & Fabric?
 - Complexity involved
@@ -29,7 +29,7 @@ iceDQ - give slide
 - Example of Top 5 use cases.
 
 
-##Questions
+## Questions
 
 - for new highly sensitive data. this will have its own icedq. will need a new edf container for this data to send to edf and separate instance of icedq might need access to this (at a row level only). otherwise keep same container and introduce namespaces and control access via this
 
