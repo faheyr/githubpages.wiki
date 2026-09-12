@@ -1,4 +1,4 @@
-##architecture principles
+## Architecture principles
 
 - BW data is transformed and extracted via SAP released extractors. As a result, we send data from SAP HANA (via SDI virtual tables) to EDF. This conforms with the EDF principle to take raw directy from source and send to EDF.
 
@@ -20,6 +20,13 @@
 
 iceDQ - give slide
 
+##Requirements
+
+- Why are we using BW, p-HANA & Fabric?
+- Complexity involved
+- How extensively are they used – how many use cases?
+- Usage level (i.e. can we rationalise based on low usage)
+- Example of Top 5 use cases.
 
 
 ##Questions
