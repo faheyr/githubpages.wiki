@@ -11,3 +11,7 @@ If you want a pipeline that triggers instantly the moment a new file is dropped 
     How it works: Use the Azure Files connector trigger, such as "When a file is added or modified (properties only)" or "When a file is created (V2)".
 
     Action: Follow it with the Blob Storage connector action "Create blob" or "Upload blob" to automatically push the file over to your container.
+
+## Azure SDK
+
+https://github.com/microsoft/ABAP-SDK-for-Azure
