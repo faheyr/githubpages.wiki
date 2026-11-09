@@ -15,6 +15,9 @@ myapps.microsoft.com
 
 ## RBAC
 
+<img width="1709" height="853" alt="image" src="https://github.com/user-attachments/assets/6da46f5e-1b8b-4f06-b709-a93535e09e5e" />
+
+
 - Owner (contributor + can change permissions)
 - Contributor (read write)
 - Reader
