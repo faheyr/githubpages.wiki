@@ -18,3 +18,5 @@ myapps.microsoft.com
 - Owner (contributor + can change permissions)
 - Contributor (read write)
 - Reader
+
+Application should have read access. 
