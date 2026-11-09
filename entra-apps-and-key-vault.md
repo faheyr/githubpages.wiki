@@ -12,3 +12,9 @@ myapps.microsoft.com
 - [Implement Azure Key Vault | AZ-204 | Episode 20](https://www.youtube.com/watch?v=haWJRvS7nBI&list=WL&index=8)
 
 - [Implement managed identities | AZ-204 | Episode 21](https://www.youtube.com/watch?v=qa2SIT0Yc6g&list=WL&index=9)
+
+## RBAC
+
+- Owner (contributor + can change permissions)
+- Contributor (read write)
+- Reader
