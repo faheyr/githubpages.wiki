@@ -20,3 +20,11 @@ myapps.microsoft.com
 - Reader
 
 Application should have read access. 
+
+<img width="1161" height="534" alt="image" src="https://github.com/user-attachments/assets/91f8ce81-2dff-4b61-b89e-cd3d08ba47a9" />
+
+<img width="1178" height="404" alt="image" src="https://github.com/user-attachments/assets/ac09b2ad-754c-422b-94a0-7e2c9b1084b7" />
+
+<img width="1153" height="432" alt="image" src="https://github.com/user-attachments/assets/6e74ce69-52f1-4248-9dc5-6ca16cf5613f" />
+
+
