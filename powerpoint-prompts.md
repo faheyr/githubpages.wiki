@@ -15,3 +15,7 @@ Preserve approved wording where required. Separate facts from interpretation. Do
 https://medium.com/write-a-catalyst/how-to-generate-editable-slides-with-ai-that-look-good-1aec3146f8cd
 
 <img width="1330" height="694" alt="image" src="https://github.com/user-attachments/assets/904c3839-3574-48dd-b931-906810325cd2" />
+
+## Prompts for different kinds of slides
+
+https://medium.com/@2315610426/10-best-business-presentation-prompts-for-chatgpt-and-claude-in-2026-1ca9c529f950
