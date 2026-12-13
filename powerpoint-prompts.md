@@ -19,3 +19,16 @@ https://medium.com/write-a-catalyst/how-to-generate-editable-slides-with-ai-that
 ## Prompts for different kinds of slides
 
 https://medium.com/@2315610426/10-best-business-presentation-prompts-for-chatgpt-and-claude-in-2026-1ca9c529f950
+
+
+
+<img width="1522" height="1334" alt="image" src="https://github.com/user-attachments/assets/afbbfbac-0327-41f8-8bc1-8dd47306f324" />
+Create an 11-slide four-quarter roadmap for [product].
+Audience: executives, product, engineering, and go-to-market leaders.
+Decision: approve sequencing and resources.
+Organize work under three strategic themes. For each initiative show customer problem, value, dependency, capacity assumption, delivery window, metric, and decision gate.
+Separate commitments from options. Identify conflicts.
+Do not invent delivery dates or estimates. Use confirmation placeholders.
+
+8. Enterprise risk assessment
+Press enter or click to view image in full size
