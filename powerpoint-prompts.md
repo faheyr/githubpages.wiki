@@ -1,6 +1,4 @@
-
-
-
+## Prompts
 For every slide, provide:
 1. Audience question and one source-supported takeaway.
 2. Exact proposed headline and supporting text.
@@ -11,3 +9,9 @@ For every slide, provide:
 7. Content proposed for notes or backup slides.
 8. Missing evidence, assumptions, and unresolved decisions.
 Preserve approved wording where required. Separate facts from interpretation. Do not invent figures or silently remove qualifications. Recommend splitting overloaded pages. Present the briefs for review before generation.
+
+## Every slide
+
+https://medium.com/write-a-catalyst/how-to-generate-editable-slides-with-ai-that-look-good-1aec3146f8cd
+
+<img width="1330" height="694" alt="image" src="https://github.com/user-attachments/assets/904c3839-3574-48dd-b931-906810325cd2" />
